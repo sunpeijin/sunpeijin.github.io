@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Mask-aware coastal scene learning under incomplete multimodal information." />
+  <meta name="author" content="senli1073" />
+  <title>Mask-Aware Multimodal Coastal Scene Learning: Identifying Urban Spatial Contexts under Incomplete Information | Peijin Sun</title>
+
+  <!-- Icon -->
+  <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#3948d2',
+            'secondary': '#9f1ae2',
+          },
+          fontFamily: {
+            'sans': ['Mulish', 'system-ui', 'sans-serif'],
+            'display': ['Kanit', 'system-ui', 'sans-serif'],
+            'newsreader': ['Newsreader', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google fonts-->
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet" />
+
+  <!-- Heroicons for icons (using Tailwind's built-in icons) -->
+
+  <!-- Custom CSS -->
+  <link type="text/css" href="static/css/main.css" rel="stylesheet" />
+  <link type="text/css" href="static/css/wc.min.css" rel="stylesheet" />
+  <script src="/static/js/research-detail.js" defer></script>
+</head>
+
+<body id="page-top">
+  <!-- Navigation-->
+  <nav class="fixed top-0 w-full bg-white border-b-2 border-blue-600 shadow-sm z-50" id="mainNav">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="flex justify-between items-center h-16">
+        <a id="page-top-title" class="text-xl font-bold text-gray-900" href="/">Peijin Sun</a>
+        <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
+        <button
+          class="lg:hidden flex items-center px-3 py-2 border rounded text-gray-500 border-gray-600 hover:text-gray-900 hover:border-gray-900"
+          type="button" id="navbarToggler" aria-controls="navbarResponsive" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="text-sm mr-2">MENU</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <div class="hidden lg:flex" id="navbarResponsive">
+          <ul class="flex space-x-8 items-center">
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#technicalskills">TechnicalSkills</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#featured">Research &amp; Innovation</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#books">Books</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#researchgrants">ResearchGrants</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a>
+						</li> -->
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a>
+						</li>
+						<li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a>
+						</li> -->
+          </ul>
+        </div>
+        <!-- Mobile menu -->
+        <div class="lg:hidden absolute top-16 left-0 w-full bg-white border-b shadow-lg" id="mobileMenu"
+          style="display: none;">
+          <ul class="py-4 px-5 space-y-3">
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#technicalskills">TechnicalSkills</a></li> -->
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#featured">Research &amp; Innovation</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#books">Books</a> -->
+            </li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#researchgrants">ResearchGrants</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a></li> -->
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a></li>
+						<li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Masthead-->
+  <header class="bg-gradient-to-br text-white text-center mt-16">
+  </header>
+
+
+  <div class="page-body my-10">
+    <div class="mx-auto flex max-w-screen-xl">
+      <aside class="hb-sidebar-container max-lg:[transform:translate3d(0,-100%,0)] lg:hidden xl:block">
+      </aside>
+      <nav class="hb-toc order-last hidden w-64 shrink-0 xl:block print:hidden px-4" aria-label="table of contents">
+      </nav>
+      <article
+        class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+        <main class="w-full min-w-0 max-w-6xl px-6 pt-8 md:px-12">
+          <a class="mb-6 inline-block text-sm font-semibold text-blue-700 hover:underline" href="/#featured">Back to Featured Research &amp; Innovation</a>
+          <h1 class="mb-6 text-3xl font-bold text-slate-900 md:text-4xl">Mask-Aware Multimodal Coastal Scene Learning: Identifying Urban Spatial Contexts under Incomplete Information</h1>
+          <div class="text-base leading-relaxed text-slate-700 md:text-lg">
+            <p class="mb-4">Research Manuscript</p>
+            <p class="mb-4"><strong>Research Areas:</strong> Multimodal Learning · Incomplete Multiview Learning · Spatial Machine Learning · Spatial Statistical Modeling</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Research Overview</h2>
+            <p class="mb-4">This research develops a mask-aware multimodal learning framework for identifying complex urban spatial scenes under incomplete information. The framework integrates three complementary information views: Coastal Environmental Context, Coastal Perceived Environment, and Human Use Patterns.</p>
+            <p class="mb-4">Rather than relying on complete data coverage or conventional imputation, the proposed approach explicitly incorporates view availability into spatial scene learning.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Methodological Framework</h2>
+            <p class="mb-4">The framework combines multimodal data integration, mask-aware prototype clustering, independent behavioral validation, and spatial hierarchical modeling to identify spatial contexts and investigate context-specific human–environment relationships.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/coastal-research-framework.jpg">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/coastal-research-framework.jpg" alt="Workflow for multimodal coastal scene learning and validation (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Overall methodological framework for mask-aware multimodal coastal scene learning.</figcaption>
+            </figure>
+
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Key Technical Innovations</h2>
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">01. Mask-Aware Multiview Learning</h3>
+            <p class="mb-4">A missing-aware clustering mechanism that accommodates incomplete information without treating unobserved views as zero-valued observations.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/coastal-mask-aware-learning.jpg">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/coastal-mask-aware-learning.jpg" alt="Mask-aware clustering with view-specific prototypes and missing views (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Mask-aware view-specific prototype clustering under incomplete information.</figcaption>
+            </figure>
+
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">02. Independent Behavioral Validation</h3>
+            <p class="mb-4">Visitor mobile presence is excluded from scene learning and subsequently used to evaluate the behavioral relevance of the identified spatial scenes.</p>
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">03. Spatial Hierarchical Modeling</h3>
+            <p class="mb-4">A spatial hierarchical negative binomial framework incorporating scene-specific varying coefficients, hierarchical partial pooling, and spatial dependence to investigate heterogeneous environment–visitation relationships.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Research Contribution</h2>
+            <p class="mb-4">The proposed framework extends multimodal spatial classification beyond descriptive scene identification toward context-specific relational analysis, supporting transferable spatial intelligence and evidence-based coastal planning.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Technology Extension</h2>
+            <p class="mb-4">The methodological framework has been further developed into a multi-agent AI platform architecture for automated spatial scene recognition, validation, and planning-oriented interpretation.</p>
+            <p class="mb-4"><a class="font-semibold text-blue-700 underline" href="/platform-1.html">Explore Multi-Agent AI Platform</a></p>
+          </div>
+        </main>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- Footer-->
+  <footer class="bg-gray-900 text-center py-8">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-gray-400 text-sm">
+        <div id="copyright-text" class="mb-2">&copy; Peijin Sun 2024-2025. All Rights Reserved.</div>
+        <a class="hover:text-white transition-colors">Github</a>
+        <span class="mx-2">&middot;</span>
+        <a class="hover:text-white transition-colors">License</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
