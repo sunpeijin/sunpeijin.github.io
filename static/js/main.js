@@ -19,13 +19,6 @@ function updateProfileSubtitle() {
     }
 }
 
-function updateFeaturedPublicationTitle() {
-    const titleLink = document.querySelector('#featured h2 a[href="/article-1.html"] span');
-    if (titleLink) {
-        titleLink.textContent = 'Popularity influence mechanism of coastal spaces in urban areas: Insights from multi-modal large language models';
-    }
-}
-
 function updateAboutMeText() {
     const aboutHeading = document.getElementById('about-me');
     const bioText = aboutHeading ? aboutHeading.parentElement : null;
@@ -244,14 +237,14 @@ function loadPDF() {
 
 window.addEventListener('load', function() {
     updateProfileSubtitle();
-    updateFeaturedPublicationTitle();
     updateAboutMeText();
     updateEducationSection();
     updateNavigationAndSectionOrder();
 
     canvas = document.getElementById('pdfCanvas');
+    if (!canvas) return;
     loadingSpinner = document.getElementById('pdfLoadingSpinner');
-    ctx = canvas ? canvas.getContext('2d') : null;
+    ctx = canvas.getContext('2d');
 
     const zoomLevel = document.getElementById('zoomLevel');
     if (zoomLevel) zoomLevel.textContent = Math.round(scale * 100) + '%';
@@ -271,15 +264,11 @@ window.addEventListener('load', function() {
     }
 
     setTimeout(function() {
-        if (!canvas) {
-            console.error('Canvas element not found! Cannot load PDF.');
-            return;
-        }
         if (shouldLoadPDF()) loadPDF();
     }, 1000);
 
     window.addEventListener('hashchange', function() {
-        if (shouldLoadPDF() && canvas && !pdfDoc) loadPDF();
+        if (shouldLoadPDF() && !pdfDoc) loadPDF();
     });
 });
 
