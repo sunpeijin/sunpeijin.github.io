@@ -1,4 +1,6 @@
 #### Publications
+- Jin, L., <strong><u>Sun, P.</u></strong>, & Song, Y. (2026). Seasonal Variations in the Popularity of Coastal Spaces in China’s Temperate Monsoon Region Using Large Language Models. Land, 15(9), 1762. [DOI](https://doi.org/10.3390/land15091762)
+
 - <strong><u>Sun, P.</u></strong>, Zhao, H., Zhong, J.,et al. (2025). Popularity influence mechanism of coastal spaces in urban areas: Insights from multi-modal large language models. Cities, 161, 105909.（SCI, JCR Q1）
   
 - <strong><u>Sun, P.</u></strong>, Sun, J., Jin, L., & Zhu, Y. (2024). COVID-19 pandemic changes the outdoor physical activity preference in Chinese city: A 7-year GPS trajectory data analysis. Cities, 152, 105253.（SCI，JCR Q1）

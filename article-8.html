@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="A large-scale spatiotemporal analysis integrating LLM-based semantic extraction, sentiment analysis, and two-way fixed-effects modeling across 13 coastal cities." />
+  <meta name="author" content="senli1073" />
+  <title>Seasonal Variations in the Popularity of Coastal Spaces in China’s Temperate Monsoon Region Using Large Language Models | Peijin Sun</title>
+
+  <!-- Icon -->
+  <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#3948d2',
+            'secondary': '#9f1ae2',
+          },
+          fontFamily: {
+            'sans': ['Mulish', 'system-ui', 'sans-serif'],
+            'display': ['Kanit', 'system-ui', 'sans-serif'],
+            'newsreader': ['Newsreader', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google fonts-->
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet" />
+
+  <!-- Heroicons for icons (using Tailwind's built-in icons) -->
+
+  <!-- Custom CSS -->
+  <link type="text/css" href="static/css/main.css" rel="stylesheet" />
+  <link type="text/css" href="static/css/wc.min.css" rel="stylesheet" />
+  <script src="/static/js/research-detail.js" defer></script>
+</head>
+
+<body id="page-top">
+  <!-- Navigation-->
+  <nav class="fixed top-0 w-full bg-white border-b-2 border-blue-600 shadow-sm z-50" id="mainNav">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="flex justify-between items-center h-16">
+        <a id="page-top-title" class="text-xl font-bold text-gray-900" href="/">Peijin Sun</a>
+        <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
+        <button
+          class="lg:hidden flex items-center px-3 py-2 border rounded text-gray-500 border-gray-600 hover:text-gray-900 hover:border-gray-900"
+          type="button" id="navbarToggler" aria-controls="mobileMenu" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="text-sm mr-2">MENU</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <div class="hidden lg:flex" id="navbarResponsive">
+          <ul class="flex space-x-8 items-center">
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#technicalskills">TechnicalSkills</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#featured">Research &amp; Innovation</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#books">Books</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#researchgrants">ResearchGrants</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a>
+						</li> -->
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a>
+						</li>
+						<li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a>
+						</li> -->
+          </ul>
+        </div>
+        <!-- Mobile menu -->
+        <div class="lg:hidden absolute top-16 left-0 w-full bg-white border-b shadow-lg" id="mobileMenu"
+          style="display: none;">
+          <ul class="py-4 px-5 space-y-3">
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#technicalskills">TechnicalSkills</a></li> -->
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#featured">Research &amp; Innovation</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#books">Books</a> -->
+            </li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#researchgrants">ResearchGrants</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a></li> -->
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a></li>
+						<li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Masthead-->
+  <header class="bg-gradient-to-br text-white text-center mt-16">
+  </header>
+
+
+  <div class="page-body my-10">
+    <div class="mx-auto flex max-w-screen-xl">
+      <aside class="hb-sidebar-container max-lg:[transform:translate3d(0,-100%,0)] lg:hidden xl:block">
+      </aside>
+      <nav class="hb-toc order-last hidden w-64 shrink-0 xl:block print:hidden px-4" aria-label="table of contents">
+      </nav>
+      <article
+        class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+        <main class="w-full min-w-0 max-w-6xl px-6 pt-8 md:px-12">
+          <a class="mb-6 inline-block text-sm font-semibold text-blue-700 hover:underline" href="/#featured">Back to Featured Research &amp; Innovation</a>
+          <h1 class="mb-6 text-3xl font-bold text-slate-900 md:text-4xl">Seasonal Variations in the Popularity of Coastal Spaces in China’s Temperate Monsoon Region Using Large Language Models</h1>
+          <div class="text-base leading-relaxed text-slate-700 md:text-lg">
+            <p class="mb-4">Lan Jin, Peijin Sun, and Yan Song</p>
+            <p class="mb-4"><em>Land</em>, 2026, 15(9), 1762.</p>
+            <p class="mb-4">The study examines how relationships between coastal space popularity and environmental conditions vary by season in China’s temperate monsoon region.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/seasonal-popularity-framework.png">
+                <img class="mx-auto h-auto w-full" src="/static/assets/img/seasonal-popularity-framework.png" alt="Framework for analyzing seasonal coastal popularity with language models and fixed effects (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Research framework for LLM-based semantic extraction, sentiment analysis, and seasonal modeling.</figcaption>
+            </figure>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Study scope</h2>
+            <p class="mb-4">The analysis uses 440,857 geotagged social media posts from 13 coastal cities, aggregated into 2,733 spatial grid cells.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Methods</h2>
+            <p class="mb-4">A fine-tuned LLaMA2-13B model performs multi-label semantic classification, and GPT-3.5-turbo supports sentiment analysis. Two-way fixed-effects models examine seasonal differences in associations between environmental characteristics and coastal space popularity.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Publication</h2>
+            <p class="mb-4"><a class="font-semibold text-blue-700 underline" href="https://doi.org/10.3390/land15091762">View Publication</a></p>
+          </div>
+        </main>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- Footer-->
+  <footer class="bg-gray-900 text-center py-8">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-gray-400 text-sm">
+        <div id="copyright-text" class="mb-2">&copy; Peijin Sun 2024-2025. All Rights Reserved.</div>
+        <a class="hover:text-white transition-colors">Github</a>
+        <span class="mx-2">&middot;</span>
+        <a class="hover:text-white transition-colors">License</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Park visitation and facility equity in Austin, Texas from 2019 to 2021." />
+  <meta name="author" content="senli1073" />
+  <title>Social equity in park facilities: Assessing park usage patterns from 2019 to 2021 during the COVID-19 pandemic | Peijin Sun</title>
+
+  <!-- Icon -->
+  <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#3948d2',
+            'secondary': '#9f1ae2',
+          },
+          fontFamily: {
+            'sans': ['Mulish', 'system-ui', 'sans-serif'],
+            'display': ['Kanit', 'system-ui', 'sans-serif'],
+            'newsreader': ['Newsreader', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google fonts-->
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet" />
+
+  <!-- Heroicons for icons (using Tailwind's built-in icons) -->
+
+  <!-- Custom CSS -->
+  <link type="text/css" href="static/css/main.css" rel="stylesheet" />
+  <link type="text/css" href="static/css/wc.min.css" rel="stylesheet" />
+  <script src="/static/js/research-detail.js" defer></script>
+</head>
+
+<body id="page-top">
+  <!-- Navigation-->
+  <nav class="fixed top-0 w-full bg-white border-b-2 border-blue-600 shadow-sm z-50" id="mainNav">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="flex justify-between items-center h-16">
+        <a id="page-top-title" class="text-xl font-bold text-gray-900" href="/">Peijin Sun</a>
+        <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
+        <button
+          class="lg:hidden flex items-center px-3 py-2 border rounded text-gray-500 border-gray-600 hover:text-gray-900 hover:border-gray-900"
+          type="button" id="navbarToggler" aria-controls="mobileMenu" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="text-sm mr-2">MENU</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <div class="hidden lg:flex" id="navbarResponsive">
+          <ul class="flex space-x-8 items-center">
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a>
+            </li>
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#technicalskills">TechnicalSkills</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#featured">Research &amp; Innovation</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#books">Books</a>
+						</li> -->
+            <li>
+              <a class="text-gray-700 hover:text-primary transition-colors" href="/#researchgrants">ResearchGrants</a>
+            </li>
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a>
+						</li> -->
+            <!-- <li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a>
+						</li>
+						<li>
+							<a class="text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a>
+						</li> -->
+          </ul>
+        </div>
+        <!-- Mobile menu -->
+        <div class="lg:hidden absolute top-16 left-0 w-full bg-white border-b shadow-lg" id="mobileMenu"
+          style="display: none;">
+          <ul class="py-4 px-5 space-y-3">
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#page-top">Home</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors" href="/#portfoliopreview">Portfolio
+                Preview</a></li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#professionalskills">ProfessionalSkills</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#technicalskills">TechnicalSkills</a></li> -->
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#featured">Research &amp; Innovation</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#books">Books</a> -->
+            </li>
+            <li><a class="block text-gray-700 hover:text-primary transition-colors"
+                href="/#researchgrants">ResearchGrants</a></li>
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors" href="#awards">Awards</a></li> -->
+            <!-- <li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#conferencepresentations">ConferencePresentations</a></li>
+						<li><a class="block text-gray-700 hover:text-primary transition-colors"
+								href="#teachinginnavation">TeachingInnavation</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Masthead-->
+  <header class="bg-gradient-to-br text-white text-center mt-16">
+  </header>
+
+
+  <div class="page-body my-10">
+    <div class="mx-auto flex max-w-screen-xl">
+      <aside class="hb-sidebar-container max-lg:[transform:translate3d(0,-100%,0)] lg:hidden xl:block">
+      </aside>
+      <nav class="hb-toc order-last hidden w-64 shrink-0 xl:block print:hidden px-4" aria-label="table of contents">
+      </nav>
+      <article
+        class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+        <main class="w-full min-w-0 max-w-6xl px-6 pt-8 md:px-12">
+          <a class="mb-6 inline-block text-sm font-semibold text-blue-700 hover:underline" href="/#featured">Back to Featured Research &amp; Innovation</a>
+          <h1 class="mb-6 text-3xl font-bold text-slate-900 md:text-4xl">Social equity in park facilities: Assessing park usage patterns from 2019 to 2021 during the COVID-19 pandemic</h1>
+          <div class="text-base leading-relaxed text-slate-700 md:text-lg">
+            <p class="mb-4">Peijin Sun and Pai Liu</p>
+            <p class="mb-4">Urban Forestry &amp; Urban Greening, Volume 117, 2026, 129249.</p>
+            <p class="mb-4"><strong>Research Areas:</strong> Human Mobility · Spatiotemporal Analytics · Social Equity · Urban Green Spaces</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Research Overview</h2>
+            <p class="mb-4">This study investigates how urban park visitation and facility preferences evolved across different sociodemographic groups during the COVID-19 pandemic. Using large-scale smartphone mobility data from Austin, Texas, the research moves beyond conventional accessibility assessments to examine social equity through observed spatial behavior and its temporal variations.</p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Data and Methodology</h2>
+            <p class="mb-4">The study integrates anonymized smartphone mobility data from SafeGraph and Advan with census demographics, park facility inventories, and built environment characteristics.</p>
+            <p class="mb-4">An origin–destination model was developed to estimate park visitation patterns between residential census block groups and park locations. Descriptive statistics, correlation analysis, and fixed-effects models with interaction terms were employed to examine temporal changes and demographic-specific associations with park facilities.</p>
+            <p class="mb-4">Demographic characteristics were associated with mobility records at the census block group level rather than directly identified for individual smartphone users.</p>
+            <p class="mb-4"><strong>Study Scope</strong></p>
+            <ul class="mb-4 list-disc space-y-2 pl-6">
+            <li>241 urban parks</li>
+            <li>11 park types</li>
+            <li>14 types of park facilities</li>
+            <li>Three years of mobility data (2019–2021)</li>
+            <li>Four target demographic groups</li>
+            </ul>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Key Findings</h2>
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">Temporal Dynamics of Park Visitation</h3>
+            <p class="mb-4">Park visitation patterns changed substantially during the pandemic, with increased use of greenbelts and smaller green spaces near residential areas. Visitor volume and diversity exhibited different patterns of change across park types.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/austin-park-figure-2.png">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/austin-park-figure-2.png" alt="Visitor counts and diversity across Austin park types from 2019 to 2021 (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Differences in visitor numbers and diversity across park types, 2019–2021.</figcaption>
+            </figure>
+
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">Facility-Specific Visitation Patterns</h3>
+            <p class="mb-4">Different park facilities demonstrated varying associations with visitor volume and diversity. These relationships also evolved across the pre-pandemic, high-intensity pandemic, and adaptation phases.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/austin-park-figure-3.jpg">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/austin-park-figure-3.jpg" alt="Correlations between Austin park facilities, visitor volume, and visitor diversity (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Correlations between park facilities and visitor volume and diversity.</figcaption>
+            </figure>
+
+            <h3 class="mt-6 mb-2 text-xl font-semibold text-slate-900">Demographic Heterogeneity and Social Equity</h3>
+            <p class="mb-4">Park facilities were associated with distinct visitation patterns among women, children, older adults, and Hispanic populations. Playgrounds and memorials showed consistently positive associations with children's visitation, while several traditional sports facilities were less positively associated with older adults' visitation.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/austin-park-figure-4.jpg">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/austin-park-figure-4.jpg" alt="Correlations between park facilities and demographic groups (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Correlations between park facilities and sociodemographic groups.</figcaption>
+            </figure>
+
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/austin-park-figure-5.jpg">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/austin-park-figure-5.jpg" alt="Model coefficients by park facility and demographic group for 2019, 2020, and 2021 (open full-size image)" loading="lazy" decoding="async">
+              </a>
+              <figcaption class="mt-3 text-sm text-gray-600">Model-based associations between park facilities and sociodemographic groups.</figcaption>
+            </figure>
+
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Research Contributions</h2>
+            <ul class="mb-4 list-disc space-y-2 pl-6">
+            <li>Extends park equity assessment from static accessibility indicators to observed human mobility patterns.</li>
+            <li>Reveals temporal and demographic heterogeneity in park facility use.</li>
+            <li>Provides empirical evidence for inclusive park design and resilient public space management.</li>
+            </ul>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Research-to-Application</h2>
+            <p class="mb-4">The research was extended into an interactive web application that enables users to explore park visitation patterns, facility equity, and key research findings through an accessible visual interface.</p>
+            <figure class="my-8">
+              <a class="block" href="/static/assets/img/austin-park-web-overview.png">
+                <img class="mx-auto h-auto max-w-full" src="/static/assets/img/austin-park-web-overview.png" alt="Overview of the interactive Austin park-use and equity explorer (open full-size image)" loading="lazy" decoding="async">
+              </a>
+            </figure>
+
+            <p class="mb-4"><a class="font-semibold text-blue-700 underline" href="https://sunpeijin.github.io/SDOH-Park-Usage-Equity/">Explore Interactive Application</a></p>
+            <h2 class="mt-10 mb-3 text-2xl font-bold text-slate-900">Publication</h2>
+            <p class="mb-4">Sun, P., &amp; Liu, P. (2026). Social equity in park facilities: Assessing park usage patterns from 2019 to 2021 during the COVID-19 pandemic. Urban Forestry &amp; Urban Greening, 117, 129249.</p>
+            <p class="mb-4"><a class="font-semibold text-blue-700 underline" href="https://doi.org/10.1016/j.ufug.2025.129249">View Publication</a></p>
+          </div>
+        </main>
+      </article>
+    </div>
+  </div>
+
+
+  <!-- Footer-->
+  <footer class="bg-gray-900 text-center py-8">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-gray-400 text-sm">
+        <div id="copyright-text" class="mb-2">&copy; Peijin Sun 2024-2025. All Rights Reserved.</div>
+        <a class="hover:text-white transition-colors">Github</a>
+        <span class="mx-2">&middot;</span>
+        <a class="hover:text-white transition-colors">License</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
