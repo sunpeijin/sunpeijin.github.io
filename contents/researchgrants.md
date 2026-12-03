@@ -1,27 +1,31 @@
-[1] Research on the driving mechanism of coastal tourism attractiveness and development driven by multimodal learning integration, ***\*Principal Investigator\****.  
+**[1] Coastal Spatial Resource Optimization through Integrated Multimodal Learning**
 
-**Liaoning Provincial Federation of Social Science Key Project**       **2024.08–2025.08**        
+National-Level Grant | Principal Investigator | 2024
 
-[2] Research on the mechanism of coastal tourism destination attractiveness and decision-making support driven by multimodal data, ***\*Principal Investigator.\****
+**[2] Machine Learning for Coastal Space Attractiveness and Development**
 
-**Dalian Federation of Social Science Key Project                        2024.09–2025.06**
+Provincial-Level Grant | Principal Investigator | 2024
 
-[3] Research on the key technologies and implementation paths for rural tourism development driven by multimodal data, ***\*Principal Investigator.\****
+**[3] Spatial Attractiveness Modeling and Intelligent Decision Support for Coastal Spaces**
 
-**Fundamental Research Funds for the Central Universities                2024.01–2024.12**
+Municipal-Level Grant | Principal Investigator | 2023
 
-[4] Research on the key technologies and implementation paths for rural tourism development driven by multimodal data, ***\*Principal Investigator.\****
+**[4] Multi-Source Data Integration and Technology Development for Rural Spaces**
 
-**Liaoning Provincial Philosophy and Social Science Planning Fund        2023.07–2025.07**
+Provincial-Level Grant | Principal Investigator | 2023
 
-[5] Research on the theoretical and practical innovation model of smart city courses driven by frontier technologies, ***\*Principal Investigator.\****
+**[5] Data-Driven Rural Spatial Planning and Development Strategies**
 
-**Dalian University of Technology Teaching Reform Fund                   2023.12–2024.12**
+Ministerial-Level Grant | Principal Investigator | 2022
 
-[6] Research on the community environmental quality and physical activity based on multi-source data fusion, ***\*Principal Investigator.\****
+**[6] Technology-Driven Innovation in Smart City Education**
 
-**Fundamental Research Funds for the Central Universities                2020.01–2023.12**
+University-Level Grant | Principal Investigator | 2021
 
-[7] Research on Planning Theories and Smart Methods for Improving Road Network Quality under the Dual Dynamics of Urban and Street-Level Perspectives, **participant.** 
+**[7] Multimodal Analytics of Neighborhood Environmental Quality and Physical Activity**
 
-**National Natural Science Foundation of China**             **2023.01–2026.12**
+Ministerial-Level Grant | Principal Investigator | 2020
+
+**[8] Intelligent Road Network Planning from Urban and Street-Level Perspectives**
+
+National-Level Grant | Research Team Member | 2023
