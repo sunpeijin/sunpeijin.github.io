@@ -12,74 +12,6 @@ if (typeof pdfjsLib !== 'undefined') {
     pdfjsLib.GlobalWorkerOptions.workerSrc = 'static/js/pdf.worker.min.js';
 }
 
-function updateProfileSubtitle() {
-    const subtitle = document.querySelector('#profile .portrait-title h3');
-    if (subtitle) {
-        subtitle.textContent = 'Spatial Data Science · Urban Analytics · Behavioral Health';
-    }
-}
-
-function updateAboutMeText() {
-    const aboutHeading = document.getElementById('about-me');
-    const bioText = aboutHeading ? aboutHeading.parentElement : null;
-    if (!bioText) return;
-
-    const paragraphs = [
-        'I am an interdisciplinary data scientist and researcher with over a decade of experience working at the intersection of architecture, urban planning, environmental systems, behavioral data, and health analytics. My work focuses on translating complex multimodal datasets into tangible, real-world insights and decision-support tools through applied AI and data-driven approaches.',
-        'My technical toolkit is built for high-dimensional data. I routinely integrate geospatial, remote sensing, mobility, behavioral, clinical, image, and text-based sources. My methodological expertise spans applied AI/ML, computer vision, NLP, multimodal modeling, predictive analytics, causal inference, and geospatial statistics.',
-        'With a strong track record bridging academic research and industry consulting, I have successfully collaborated across urban development, commercial strategy, and digital health initiatives. By connecting complex data with human behavior and environmental contexts, I am passionate about engineering evidence-based solutions that drive measurable impact across health, urban, and applied AI domains.'
-    ];
-
-    bioText.querySelectorAll('p').forEach(function(paragraph) {
-        paragraph.remove();
-    });
-
-    paragraphs.forEach(function(text) {
-        const paragraph = document.createElement('p');
-        paragraph.textContent = text;
-        bioText.appendChild(paragraph);
-    });
-}
-
-function updateEducationSection() {
-    const headings = Array.from(document.querySelectorAll('.section-subheading'));
-    const experienceHeading = headings.find(function(heading) {
-        return heading.textContent.trim() === 'Experience';
-    });
-    const educationHeading = headings.find(function(heading) {
-        return heading.textContent.trim() === 'Education';
-    });
-
-    if (experienceHeading && experienceHeading.parentElement) {
-        experienceHeading.parentElement.remove();
-    }
-    if (!educationHeading || !educationHeading.parentElement) return;
-
-    const educationBlock = educationHeading.parentElement;
-    const educationWrapper = educationBlock.parentElement;
-    if (educationWrapper) {
-        educationWrapper.className = 'mt-6 dark:text-gray-300';
-    }
-
-    educationBlock.innerHTML = `
-        <div class="section-subheading mb-3">Education</div>
-        <ul class="space-y-3">
-            <li>
-                <p class="course font-medium">Ph.D., Urban Planning</p>
-                <p class="text-sm">University of North Carolina at Chapel Hill (Joint Program), 2020</p>
-            </li>
-            <li>
-                <p class="course font-medium">Master of Engineering, Urban Systems Engineering</p>
-                <p class="text-sm">Dalian University of Technology, 2016</p>
-            </li>
-            <li>
-                <p class="course font-medium">Bachelor of Engineering, Urban Systems Engineering</p>
-                <p class="text-sm">Dalian University of Technology, 2014</p>
-            </li>
-        </ul>
-    `;
-}
-
 function updateNavigationAndSectionOrder() {
     document.querySelectorAll('a[href="#professionalskills"]').forEach(function(link) {
         link.textContent = 'Work Experience';
@@ -236,9 +168,6 @@ function loadPDF() {
 }
 
 window.addEventListener('load', function() {
-    updateProfileSubtitle();
-    updateAboutMeText();
-    updateEducationSection();
     updateNavigationAndSectionOrder();
 
     canvas = document.getElementById('pdfCanvas');
