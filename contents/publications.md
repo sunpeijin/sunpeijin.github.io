@@ -1,5 +1,8 @@
 #### Publications
-- Jin, L., <strong><u>Sun, P.</u></strong>, & Song, Y. (2026). Seasonal Variations in the Popularity of Coastal Spaces in China’s Temperate Monsoon Region Using Large Language Models. Land, 15(9), 1762. [DOI](https://doi.org/10.3390/land15091762)
+
+- **Sun, P.**, Liu, P. (2026). Social equity in park facilities: Assessing park usage patterns from 2019 to 2021 during the COVID-19 pandemic. Urban Forestry & Urban Greening, 117, 129249.（SCI, JCR Q1）
+
+- Jin, L., <strong><u>Sun, P.</u></strong>, & Song, Y. (2026). Seasonal Variations in the Popularity of Coastal Spaces in China’s Temperate Monsoon Region Using Large Language Models. Land, 15(9), 1762. 
 
 - <strong><u>Sun, P.</u></strong>, Zhao, H., Zhong, J.,et al. (2025). Popularity influence mechanism of coastal spaces in urban areas: Insights from multi-modal large language models. Cities, 161, 105909.（SCI, JCR Q1）
   
